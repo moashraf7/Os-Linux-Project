@@ -5,3 +5,5 @@ subproject2_langs/main_cpp
 subproject1_bash/backups/*.tar.gz
 subproject1_bash/sandbox/*
 !subproject1_bash/sandbox/.gitkeep
+*.pyc
+__pycache__/
