@@ -1,0 +1,108 @@
+SEARCH AND TEXT PROCESSING REPORT
+=================================
+Generated on: Mon Dec 14 06:26:12 PM EET 2026
+Working directory: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/sandbox/os_lab_search
+Search pattern: ERROR
+
+== Find all .txt files ==
+./data/a.txt
+./data/b.txt
+./logs/debug.txt
+
+== Find all .log files ==
+./server.log
+./logs/old_server.log
+
+== Number of .txt files ==
+3
+
+== Number of .log files ==
+2
+
+== ERROR lines with line numbers ==
+4:ERROR Database connection failed
+6:ERROR Database connection failed
+9:ERROR File not found: config.yaml
+12:ERROR Database connection failed
+
+== Count of each log level ==
+ERROR: 4
+WARNING: 3
+INFO: 6
+
+== Case-insensitive search for database ==
+ERROR Database connection failed
+ERROR Database connection failed
+ERROR Database connection failed
+
+== ERROR or WARNING lines ==
+WARNING Disk usage at 85%
+ERROR Database connection failed
+ERROR Database connection failed
+WARNING Memory usage high
+ERROR File not found: config.yaml
+WARNING Disk usage at 85%
+ERROR Database connection failed
+
+== Custom search pattern: ERROR ==
+4:ERROR Database connection failed
+6:ERROR Database connection failed
+9:ERROR File not found: config.yaml
+12:ERROR Database connection failed
+
+== Search multiple files under logs/ ==
+logs/old_server.log:4:ERROR Database connection failed
+logs/old_server.log:6:ERROR Database connection failed
+logs/old_server.log:9:ERROR File not found: config.yaml
+logs/old_server.log:12:ERROR Database connection failed
+
+== Names of files containing the pattern ==
+./server.log
+./logs/old_server.log
+
+== First 3 lines ==
+INFO  Server started
+INFO  User login: alice
+WARNING Disk usage at 85%
+
+== Last 3 lines ==
+WARNING Disk usage at 85%
+ERROR Database connection failed
+INFO  User logout: bob
+
+== Sorted log messages ==
+ERROR Database connection failed
+ERROR Database connection failed
+ERROR Database connection failed
+ERROR File not found: config.yaml
+INFO  Server heartbeat
+INFO  Server started
+INFO  User login: alice
+INFO  User login: alice
+INFO  User login: bob
+INFO  User logout: bob
+WARNING Disk usage at 85%
+WARNING Disk usage at 85%
+WARNING Memory usage high
+
+== Most frequent messages ==
+      3 ERROR Database connection failed
+      2 WARNING Disk usage at 85%
+      2 INFO  User login: alice
+      1 WARNING Memory usage high
+      1 INFO  User logout: bob
+      1 INFO  User login: bob
+      1 INFO  Server started
+      1 INFO  Server heartbeat
+      1 ERROR File not found: config.yaml
+
+== Repeated lines only ==
+ERROR Database connection failed
+INFO  User login: alice
+WARNING Disk usage at 85%
+
+== Total number of lines in the log ==
+13
+
+== ERROR lines counted using a pipe ==
+4
