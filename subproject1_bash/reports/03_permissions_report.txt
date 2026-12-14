@@ -1,0 +1,231 @@
+PERMISSIONS AND USERS REPORT
+============================
+Generated on: Mon Dec 14 07:48:07 PM EET 2026
+Working directory: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/sandbox/os_lab_perms
+Current user: mohamed-ashraf
+
+=== Part 1: Linux Permissions ===
+
+Permission structure: -rwxr-xr--
+
+Character 1: File type
+
+  - = Regular file
+  d = Directory
+  l = Symbolic link
+
+Characters 2-4: Owner  (u)
+Characters 5-7: Group  (g)
+Characters 8-10: Others (o)
+
+Numeric permission values:
+
+  r = Read    = 4
+  w = Write   = 2
+  x = Execute = 1
+
+Example:
+
+  754 = rwxr-xr--
+
+  Owner  = 7 = rwx
+  Group  = 5 = r-x
+  Others = 4 = r--
+
+Permissions on regular files:
+
+  r = Read file contents
+  w = Modify file contents
+  x = Execute the file as a program
+
+Permissions on directories:
+
+  r = List directory entry names
+  w = Create, remove or rename directory entries
+  x = Traverse the directory and access its entries
+
+Creating or removing entries generally requires
+both write (w) and execute (x) permissions
+on the parent directory.
+
+The sticky bit restricts entry deletion and
+renaming in shared directories such as /tmp.
+
+
+=== Reset Permissions ===
+[OK] chmod 644 file_numeric.txt
+[OK] chmod 644 file_symbolic.txt
+[OK] chmod 644 script_demo.sh
+[OK] chmod 755 shared
+
+=== BEFORE chmod ===
+-rw-r--r-- 1 mohamed-ashraf mohamed-ashraf  0 Dec 14 19:41 file_numeric.txt
+-rw-r--r-- 1 mohamed-ashraf mohamed-ashraf  0 Dec 14 19:41 file_symbolic.txt
+-rw-r--r-- 1 mohamed-ashraf mohamed-ashraf 66 Dec 14 19:41 script_demo.sh
+drwxr-xr-x 2 mohamed-ashraf mohamed-ashraf 4096 Dec 14 19:41 shared
+
+--- Numeric and symbolic permissions ---
+Format: Numeric (%a) | Symbolic (%A) | Name (%n)
+644 -rw-r--r-- file_numeric.txt
+644 -rw-r--r-- file_symbolic.txt
+644 -rw-r--r-- script_demo.sh
+755 drwxr-xr-x shared
+
+=== Numeric Permission Changes ===
+[OK] chmod 600 file_numeric.txt
+[OK] chmod 755 script_demo.sh
+
+=== Symbolic Permission Changes ===
+[OK] chmod u+x,g-r,o-r file_symbolic.txt
+[OK] chmod u=rwx,g=rx,o= shared
+
+=== AFTER chmod ===
+-rw------- 1 mohamed-ashraf mohamed-ashraf  0 Dec 14 19:41 file_numeric.txt
+-rwx------ 1 mohamed-ashraf mohamed-ashraf  0 Dec 14 19:41 file_symbolic.txt
+-rwxr-xr-x 1 mohamed-ashraf mohamed-ashraf 66 Dec 14 19:41 script_demo.sh
+drwxr-x--- 2 mohamed-ashraf mohamed-ashraf 4096 Dec 14 19:41 shared
+
+--- Numeric and symbolic permissions ---
+Format: Numeric (%a) | Symbolic (%A) | Name (%n)
+600 -rw------- file_numeric.txt
+700 -rwx------ file_symbolic.txt
+755 -rwxr-xr-x script_demo.sh
+750 drwxr-x--- shared
+
+=== Verify Expected Permissions ===
+[OK] file_numeric.txt: 600
+[OK] file_symbolic.txt: 700
+[OK] script_demo.sh: 755
+[OK] shared: 750
+
+=== Verify Execution Permission ===
+Permission demonstration: execution successful
+[OK] Execute permission verified
+
+=== Verify Execution Denial ===
+[OK] chmod 644 script_demo.sh
+[OK] chmod 755 script_demo.sh
+[OK] Execution denied without execute permission
+Permission demonstration: execution successful
+[OK] Execute permission restored
+
+=== Verify Read Permission Denial ===
+[OK] chmod 000 file_numeric.txt
+[OK] chmod 600 file_numeric.txt
+[OK] Reading denied without read permission
+[OK] Read permission restored
+
+=== Final Permission Verification ===
+[OK] file_numeric.txt: 600
+[OK] file_symbolic.txt: 700
+[OK] script_demo.sh: 755
+[OK] shared: 750
+
+=== Part 2: User and Group Information ===
+--- Current username ---
+mohamed-ashraf
+
+--- User ID and Group IDs ---
+uid=1000(mohamed-ashraf) gid=1000(mohamed-ashraf) groups=1000(mohamed-ashraf),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),100(users),114(lpadmin),123(lxd)
+
+--- Current user groups ---
+mohamed-ashraf adm cdrom sudo dip plugdev users lpadmin lxd
+
+--- Current user account information ---
+mohamed-ashraf:x:1000:1000:Mohamed ashraf:/home/mohamed-ashraf:/bin/bash
+
+--- Primary group information ---
+mohamed-ashraf:x:1000:
+
+--- File ownership ---
+Owner: mohamed-ashraf | Group: mohamed-ashraf | File: file_numeric.txt
+Owner: mohamed-ashraf | Group: mohamed-ashraf | File: file_symbolic.txt
+Owner: mohamed-ashraf | Group: mohamed-ashraf | File: script_demo.sh
+Owner: mohamed-ashraf | Group: mohamed-ashraf | File: shared
+
+=== Group Ownership Demonstration ===
+Available groups: mohamed-ashraf adm cdrom sudo dip plugdev users lpadmin lxd
+Original group: mohamed-ashraf
+Target group: adm
+
+--- Ownership before chgrp ---
+mohamed-ashraf:mohamed-ashraf file_numeric.txt
+
+--- Apply group ownership ---
+
+--- Ownership after chgrp ---
+mohamed-ashraf:adm file_numeric.txt
+[OK] Group ownership verified: adm
+[OK] Group changed from mohamed-ashraf to adm
+
+--- Restore primary group ---
+[OK] Primary group restored: mohamed-ashraf
+mohamed-ashraf:mohamed-ashraf file_numeric.txt
+
+=== Verify Permissions After chgrp ===
+[OK] file_numeric.txt: 600
+[OK] file_symbolic.txt: 700
+[OK] script_demo.sh: 755
+[OK] shared: 750
+
+=== Part 3: User Administration ===
+Administrative execution policy:
+System accounts and groups are not modified.
+Reason: Avoid modifying host system accounts.
+Group ownership is demonstrated on test files.
+Account creation and removal are not tested.
+Account modification requires a dedicated lab environment.
+
+Linux user administration commands:
+
+groupadd
+  Creates a new group.
+
+useradd
+  Creates a new user account.
+
+usermod
+  Modifies an existing user account.
+
+userdel
+  Removes a user account.
+
+groupdel
+  Removes a group.
+
+id
+  Displays user and group identifiers.
+
+groups
+  Displays group memberships.
+
+getent
+  Retrieves account and group information.
+
+chgrp
+  Changes the group ownership of a file.
+  A regular file owner can generally assign
+  a group they belong to.
+
+chown
+  Changes file ownership.
+  Changing the owner to another user generally
+  requires administrative privileges.
+
+Safety policy:
+
+Administrative commands that modify accounts
+are not executed on the host operating system.
+
+Practical account creation and removal should
+be demonstrated in an authorized virtual machine
+or a dedicated laboratory environment.
+
+The account administration section is theoretical.
+
+Group ownership has been demonstrated practically
+using chgrp on a test file.
+
+No system accounts or groups have been modified.
+
+[OK] Administration concepts displayed
