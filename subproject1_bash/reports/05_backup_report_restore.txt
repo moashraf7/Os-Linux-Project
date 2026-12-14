@@ -1,0 +1,71 @@
+BACKUP AND RESTORE REPORT
+=========================
+Generated on: Tue Dec 15 01:41:28 AM EET 2026
+Mode: restore
+
+=== Restore Operation ===
+Archive: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/backups/backup_20261215_013708_rdR8Vx.tar.gz
+Requested member: os_lab_backup_source/sub/more.txt
+[OK] Archive verification passed
+[OK] Requested regular file found
+Restore directory: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/sandbox/os_lab_restored/restore_20261215_014128_7BqtTE
+[OK] Selected file extracted
+[OK] File restored successfully
+Restored file: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/sandbox/os_lab_restored/restore_20261215_014128_7BqtTE/more.txt
+Restored file size: 12 bytes
+Restored file permissions: 600
+Original permissions and timestamps were not restored.
+-rw------- 1 mohamed-ashraf mohamed-ashraf 12 Dec 15 01:41 /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/sandbox/os_lab_restored/restore_20261215_014128_7BqtTE/more.txt
+
+=== Design Decisions and Limitations ===
+
+Backup design:
+
+- Backups use compressed tar archives.
+- Archive names contain a timestamp and a unique suffix.
+- Existing backup archives are not overwritten.
+- Archives are stored inside the project backups directory.
+- Archive files use permissions 600.
+- Symbolic links and hard-linked source files are rejected.
+- Only regular files and directories are supported.
+- Overlapping source and output directories are rejected.
+- The root directory cannot be used as a backup source.
+
+Restore design:
+
+- Archives must be inside the project backups directory.
+- Restoration supports one regular file per operation.
+- The complete member name must be supplied.
+- Member paths are restricted to simple supported characters.
+- Absolute paths and parent-directory references are rejected.
+- Each restoration uses a new destination directory.
+- Existing source files are not overwritten.
+- Restored file contents are preserved.
+- Original permissions and timestamps are not restored.
+- Restored files use permissions 600.
+
+Verification:
+
+- tar -tzf checks whether the archive can be read.
+- SHA-256 records the archive checksum.
+- A recorded checksum must be compared with a trusted
+  reference checksum to detect subsequent changes.
+- Archive readability does not guarantee authenticity.
+- Demo mode uses cmp to verify restored file contents.
+- The source should remain unchanged during backup.
+
+Reporting:
+
+- Separate reports are maintained for each operation mode.
+- Each report represents the latest successful operation.
+- Failed operations do not replace previous reports.
+- Temporary files are cleaned up during normal error handling.
+- An empty restore directory may remain after a failed restore.
+
+[OK] Design decisions documented
+
+=== Operation Summary ===
+Mode: restore
+Operation completed successfully.
+Existing source files were not overwritten.
+Report represents the latest successful operation of this mode.
