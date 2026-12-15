@@ -1,2 +1,2 @@
 OS Linux Project
-Status: Main branch update
+Status: Main and feature updates combined
