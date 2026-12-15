@@ -1,0 +1,196 @@
+INTERACTIVE MENU REPORT
+=======================
+
+Design Decisions and Limitations:
+
+- This report is a persistent operation log.
+- New sessions append events to the existing report.
+- Previous session history is intentionally preserved.
+- The menu delegates tasks to Scripts 01 through 05.
+- Child script exit statuses are recorded.
+- Custom backup sources are restricted to sandbox folders.
+- Restore archives are restricted to the backups directory.
+- Confirmations are read from standard input.
+- Redirected input may also be consumed by child scripts.
+- Interactive session exit status does not summarize
+  all previous task failures.
+- The menu does not provide complete security isolation.
+
+Session History
+===============
+
+[2026-12-15 02:08:32] Menu session started
+[2026-12-15 02:09:04] User selected exit
+[2026-12-15 02:09:04] Menu session ended (exit status 0)
+[2026-12-15 02:09:12] Menu session started
+[2026-12-15 02:09:12] User selected exit
+[2026-12-15 02:09:12] Menu session ended (exit status 0)
+[2026-12-15 02:09:30] Menu session started
+[2026-12-15 02:09:30] Selected option: 1
+[2026-12-15 02:09:44] Started: 01_files_dirs.sh
+[2026-12-15 02:10:31] Success: 01_files_dirs.sh (exit status 0)
+[2026-12-15 02:10:31] Option 1 finished with status 0
+[2026-12-15 02:10:31] Menu session ended (exit status 0)
+[2026-12-15 02:10:45] Menu session started
+[2026-12-15 02:10:45] Selected option: 1
+[2026-12-15 02:10:56] Started: 01_files_dirs.sh
+[2026-12-15 02:11:11] Success: 01_files_dirs.sh (exit status 0)
+[2026-12-15 02:11:11] Option 1 finished with status 0
+[2026-12-15 02:11:11] Menu session ended (exit status 0)
+[2026-12-15 02:12:01] Menu session started
+[2026-12-15 02:12:01] Selected option: 2
+[2026-12-15 02:12:01] Started: 02_search_text.sh
+[2026-12-15 02:12:01] Success: 02_search_text.sh (exit status 0)
+[2026-12-15 02:12:01] Option 2 finished with status 0
+[2026-12-15 02:12:01] Menu session ended (exit status 0)
+[2026-12-15 02:12:33] Menu session started
+[2026-12-15 02:12:33] Selected option: 2
+[2026-12-15 02:12:33] Started: 02_search_text.sh
+[2026-12-15 02:12:33] Success: 02_search_text.sh (exit status 0)
+[2026-12-15 02:12:33] Option 2 finished with status 0
+[2026-12-15 02:12:33] Menu session ended (exit status 0)
+[2026-12-15 02:12:58] Menu session started
+[2026-12-15 02:12:58] Selected option: 3
+[2026-12-15 02:12:58] Started: 03_permissions_users.sh
+[2026-12-15 02:12:58] Success: 03_permissions_users.sh (exit status 0)
+[2026-12-15 02:12:58] Option 3 finished with status 0
+[2026-12-15 02:12:58] Menu session ended (exit status 0)
+[2026-12-15 02:13:12] Menu session started
+[2026-12-15 02:13:12] Selected option: 4
+[2026-12-15 02:13:12] Started: 04_system_info.sh
+[2026-12-15 02:13:12] Success: 04_system_info.sh (exit status 0)
+[2026-12-15 02:13:12] Option 4 finished with status 0
+[2026-12-15 02:13:12] Menu session ended (exit status 0)
+[2026-12-15 02:13:28] Menu session started
+[2026-12-15 02:13:28] Selected option: 5
+[2026-12-15 02:13:28] Started: 05_backup.sh
+[2026-12-15 02:13:28] Success: 05_backup.sh (exit status 0)
+[2026-12-15 02:13:28] Option 5 finished with status 0
+[2026-12-15 02:13:28] Menu session ended (exit status 0)
+[2026-12-15 02:13:41] Menu session started
+[2026-12-15 02:13:41] Selected option: 5
+[2026-12-15 02:13:41] Started: 05_backup.sh
+[2026-12-15 02:13:41] Success: 05_backup.sh (exit status 0)
+[2026-12-15 02:13:41] Option 5 finished with status 0
+[2026-12-15 02:13:41] Menu session ended (exit status 0)
+[2026-12-15 02:13:53] Menu session started
+[2026-12-15 02:13:53] Selected option: 6
+[2026-12-15 02:13:53] Started: 05_backup.sh
+[2026-12-15 02:13:54] Success: 05_backup.sh (exit status 0)
+[2026-12-15 02:13:54] Option 6 finished with status 0
+[2026-12-15 02:13:54] Menu session ended (exit status 0)
+[2026-12-15 02:14:27] Menu session started
+[2026-12-15 02:14:27] Selected option: 7
+[2026-12-15 02:14:27] Started: 05_backup.sh
+[2026-12-15 02:14:28] Success: 05_backup.sh (exit status 0)
+[2026-12-15 02:14:28] Option 7 finished with status 0
+[2026-12-15 02:14:28] Menu session ended (exit status 0)
+[2026-12-15 02:14:49] Menu session started
+[2026-12-15 02:14:49] Selected option: 8
+[2026-12-15 02:14:49] Option 8 finished with status 0
+[2026-12-15 02:14:49] User selected exit
+[2026-12-15 02:14:49] Menu session ended (exit status 0)
+[2026-12-15 02:15:08] Menu session started
+[2026-12-15 02:15:08] Selected option: 1
+[2026-12-15 02:15:08] File management cancelled
+[2026-12-15 02:15:08] Option 1 finished with status 2
+[2026-12-15 02:15:09] Menu session ended (exit status 2)
+[2026-12-15 02:15:28] Menu session started
+[2026-12-15 02:15:28] Selected option: 6
+[2026-12-15 02:15:28] Restoration cancelled
+[2026-12-15 02:15:28] Option 6 finished with status 2
+[2026-12-15 02:15:28] Menu session ended (exit status 2)
+[2026-12-15 02:15:45] Menu session started
+[2026-12-15 02:15:45] Selected option: 7
+[2026-12-15 02:15:45] Backup demo cancelled
+[2026-12-15 02:15:45] Option 7 finished with status 2
+[2026-12-15 02:15:45] Menu session ended (exit status 2)
+[2026-12-15 02:16:00] Menu session started
+[2026-12-15 02:16:00] Empty menu input
+[2026-12-15 02:16:00] Invalid menu option
+[2026-12-15 02:16:00] Invalid menu option
+[2026-12-15 02:16:00] Invalid menu option
+[2026-12-15 02:16:00] Invalid menu option
+[2026-12-15 02:16:00] User selected exit
+[2026-12-15 02:16:00] Menu session ended (exit status 0)
+[2026-12-15 02:16:29] Menu session started
+[2026-12-15 02:16:29] Selected option: 5
+[2026-12-15 02:16:29] Option 5 finished with status 1
+[2026-12-15 02:16:29] Menu session ended (exit status 1)
+[2026-12-15 02:16:29] Menu session started
+[2026-12-15 02:16:29] Selected option: 5
+[2026-12-15 02:16:30] Option 5 finished with status 1
+[2026-12-15 02:16:30] Menu session ended (exit status 1)
+[2026-12-15 02:16:30] Menu session started
+[2026-12-15 02:16:30] Selected option: 5
+[2026-12-15 02:16:30] Option 5 finished with status 1
+[2026-12-15 02:16:30] Menu session ended (exit status 1)
+[2026-12-15 02:16:30] Menu session started
+[2026-12-15 02:16:30] Selected option: 5
+[2026-12-15 02:16:30] Option 5 finished with status 1
+[2026-12-15 02:16:30] Menu session ended (exit status 1)
+[2026-12-15 02:16:44] Menu session started
+[2026-12-15 02:16:44] Selected option: 5
+[2026-12-15 02:16:44] Option 5 finished with status 1
+[2026-12-15 02:16:44] Menu session ended (exit status 1)
+[2026-12-15 02:16:58] Menu session started
+[2026-12-15 02:16:58] Selected option: 6
+[2026-12-15 02:16:58] Option 6 finished with status 1
+[2026-12-15 02:16:58] Menu session ended (exit status 1)
+[2026-12-15 02:17:17] Menu session started
+[2026-12-15 02:17:17] Selected option: 6
+[2026-12-15 02:17:17] Option 6 finished with status 1
+[2026-12-15 02:17:17] Menu session ended (exit status 1)
+[2026-12-15 02:17:28] Menu session started
+[2026-12-15 02:17:28] Selected option: 6
+[2026-12-15 02:17:28] Started: 05_backup.sh
+[2026-12-15 02:17:28] Failure: 05_backup.sh (exit status 1)
+[2026-12-15 02:17:28] Option 6 finished with status 1
+[2026-12-15 02:17:28] Menu session ended (exit status 1)
+[2026-12-15 02:18:36] Menu session started
+[2026-12-15 02:18:36] Selected option: 2
+[2026-12-15 02:18:36] Started: 02_search_text.sh
+[2026-12-15 02:18:36] Success: 02_search_text.sh (exit status 0)
+[2026-12-15 02:18:36] Option 2 finished with status 0
+[2026-12-15 02:18:36] Selected option: 4
+[2026-12-15 02:18:36] Started: 04_system_info.sh
+[2026-12-15 02:18:36] Success: 04_system_info.sh (exit status 0)
+[2026-12-15 02:18:36] Option 4 finished with status 0
+[2026-12-15 02:18:36] Selected option: 8
+[2026-12-15 02:18:36] Option 8 finished with status 0
+[2026-12-15 02:18:36] User selected exit
+[2026-12-15 02:18:36] Menu session ended (exit status 0)
+[2026-12-15 02:18:46] Menu session started
+[2026-12-15 02:18:46] Selected option: 5
+[2026-12-15 02:18:46] Option 5 finished with status 1
+[2026-12-15 02:18:46] Menu session ended (exit status 1)
+[2026-12-15 02:19:02] Menu session started
+[2026-12-15 02:19:02] Selected option: 6
+[2026-12-15 02:19:02] Option 6 finished with status 1
+[2026-12-15 02:19:02] Menu session ended (exit status 1)
+[2026-12-15 02:19:19] Menu session started
+[2026-12-15 02:19:19] Selected option: 6
+[2026-12-15 02:19:19] Option 6 finished with status 1
+[2026-12-15 02:19:19] Menu session ended (exit status 1)
+[2026-12-15 02:19:51] Menu session started
+[2026-12-15 02:20:01] Menu closed by end of input
+[2026-12-15 02:20:01] Menu session ended (exit status 0)
+[2026-12-15 02:20:15] Menu session started
+[2026-12-15 02:20:19] Menu interrupted by INT
+[2026-12-15 02:20:19] Menu session ended (exit status 130)
+[2026-12-15 02:21:14] Menu session started
+[2026-12-15 02:21:14] Direct exit requested
+[2026-12-15 02:21:14] Menu session ended (exit status 0)
+[2026-12-15 02:22:49] Menu session started
+[2026-12-15 02:22:49] Selected option: 4
+[2026-12-15 02:22:49] Started: 04_system_info.sh
+[2026-12-15 02:22:50] Success: 04_system_info.sh (exit status 0)
+[2026-12-15 02:22:50] Option 4 finished with status 0
+[2026-12-15 02:22:50] Menu session ended (exit status 0)
+[2026-12-15 02:23:28] Menu session started
+[2026-12-15 02:23:37] Selected option: 4
+[2026-12-15 02:23:37] Started: 04_system_info.sh
+[2026-12-15 02:23:37] Success: 04_system_info.sh (exit status 0)
+[2026-12-15 02:23:37] Option 4 finished with status 0
+[2026-12-15 02:23:38] User selected exit
+[2026-12-15 02:23:38] Menu session ended (exit status 0)

@@ -1,21 +1,21 @@
 BACKUP AND RESTORE REPORT
 =========================
-Generated on: Tue Dec 15 01:41:28 AM EET 2026
+Generated on: Tue Dec 15 02:13:53 AM EET 2026
 Mode: restore
 
 === Restore Operation ===
-Archive: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/backups/backup_20261215_013708_rdR8Vx.tar.gz
-Requested member: os_lab_backup_source/sub/more.txt
+Archive: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/backups/backup_20261215_021341_IRaE1j.tar.gz
+Requested member: menu_backup_test/test.txt
 [OK] Archive verification passed
 [OK] Requested regular file found
-Restore directory: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/sandbox/os_lab_restored/restore_20261215_014128_7BqtTE
+Restore directory: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/sandbox/os_lab_restored/restore_20261215_021353_VvXEIO
 [OK] Selected file extracted
 [OK] File restored successfully
-Restored file: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/sandbox/os_lab_restored/restore_20261215_014128_7BqtTE/more.txt
-Restored file size: 12 bytes
+Restored file: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/sandbox/os_lab_restored/restore_20261215_021353_VvXEIO/test.txt
+Restored file size: 22 bytes
 Restored file permissions: 600
 Original permissions and timestamps were not restored.
--rw------- 1 mohamed-ashraf mohamed-ashraf 12 Dec 15 01:41 /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/sandbox/os_lab_restored/restore_20261215_014128_7BqtTE/more.txt
+-rw------- 1 mohamed-ashraf mohamed-ashraf 22 Dec 15 02:13 /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/sandbox/os_lab_restored/restore_20261215_021353_VvXEIO/test.txt
 
 === Design Decisions and Limitations ===
 

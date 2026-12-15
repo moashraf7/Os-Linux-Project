@@ -1,8 +1,8 @@
 SEARCH AND TEXT PROCESSING REPORT
 =================================
-Generated on: Mon Dec 14 06:26:12 PM EET 2026
+Generated on: Tue Dec 15 02:18:36 AM EET 2026
 Working directory: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/sandbox/os_lab_search
-Search pattern: ERROR
+Search pattern: WARNING
 
 == Find all .txt files ==
 ./data/a.txt
@@ -44,17 +44,15 @@ ERROR File not found: config.yaml
 WARNING Disk usage at 85%
 ERROR Database connection failed
 
-== Custom search pattern: ERROR ==
-4:ERROR Database connection failed
-6:ERROR Database connection failed
-9:ERROR File not found: config.yaml
-12:ERROR Database connection failed
+== Custom search pattern: WARNING ==
+3:WARNING Disk usage at 85%
+7:WARNING Memory usage high
+11:WARNING Disk usage at 85%
 
 == Search multiple files under logs/ ==
-logs/old_server.log:4:ERROR Database connection failed
-logs/old_server.log:6:ERROR Database connection failed
-logs/old_server.log:9:ERROR File not found: config.yaml
-logs/old_server.log:12:ERROR Database connection failed
+logs/old_server.log:3:WARNING Disk usage at 85%
+logs/old_server.log:7:WARNING Memory usage high
+logs/old_server.log:11:WARNING Disk usage at 85%
 
 == Names of files containing the pattern ==
 ./server.log

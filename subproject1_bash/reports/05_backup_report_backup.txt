@@ -1,25 +1,25 @@
 BACKUP AND RESTORE REPORT
 =========================
-Generated on: Tue Dec 15 01:39:18 AM EET 2026
+Generated on: Tue Dec 15 02:13:41 AM EET 2026
 Mode: backup
 
 === Backup Operation ===
 [OK] Source directory validated
-Source: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/sandbox/custom_backup_test
-Archive: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/backups/backup_20261215_013918_5WurUv.tar.gz
+Source: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/sandbox/menu_backup_test
+Archive: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/backups/backup_20261215_021341_IRaE1j.tar.gz
 [OK] Compressed backup created
 
 === Archive Verification ===
 [OK] Archive is readable
-Archive size: 186 bytes
+Archive size: 192 bytes
 Archive permissions: 600
-SHA-256: 9ea28e95fb3e41a81e70b295df9603af7e71784514d5546c60c4f1ae3f46a4f6  /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/backups/backup_20261215_013918_5WurUv.tar.gz
+SHA-256: e67bc36f3de2b01c9b3de67a548679d2c6a6e4bca423f78d1cf508999b2202f2  /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/backups/backup_20261215_021341_IRaE1j.tar.gz
 
 === Archive Contents ===
-custom_backup_test/
-custom_backup_test/test.txt
+menu_backup_test/
+menu_backup_test/test.txt
 [OK] Backup verified successfully
-Backup saved to: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/backups/backup_20261215_013918_5WurUv.tar.gz
+Backup saved to: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/backups/backup_20261215_021341_IRaE1j.tar.gz
 
 === Design Decisions and Limitations ===
 

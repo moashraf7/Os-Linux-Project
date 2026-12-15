@@ -1,6 +1,6 @@
 BACKUP AND RESTORE REPORT
 =========================
-Generated on: Tue Dec 15 01:45:27 AM EET 2026
+Generated on: Tue Dec 15 02:14:27 AM EET 2026
 Mode: demo
 
 === Demo Source Preparation ===
@@ -10,14 +10,14 @@ Mode: demo
 === Backup Operation ===
 [OK] Source directory validated
 Source: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/sandbox/os_lab_backup_source
-Archive: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/backups/backup_20261215_014527_chH31K.tar.gz
+Archive: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/backups/backup_20261215_021427_9VVczH.tar.gz
 [OK] Compressed backup created
 
 === Archive Verification ===
 [OK] Archive is readable
 Archive size: 244 bytes
 Archive permissions: 600
-SHA-256: d2315441c921bcc936fad811525bd0cdd54c8e6d475ed0daeb4c79183c3773d8  /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/backups/backup_20261215_014527_chH31K.tar.gz
+SHA-256: d2315441c921bcc936fad811525bd0cdd54c8e6d475ed0daeb4c79183c3773d8  /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/backups/backup_20261215_021427_9VVczH.tar.gz
 
 === Archive Contents ===
 os_lab_backup_source/
@@ -25,25 +25,25 @@ os_lab_backup_source/data.txt
 os_lab_backup_source/sub/
 os_lab_backup_source/sub/more.txt
 [OK] Backup verified successfully
-Backup saved to: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/backups/backup_20261215_014527_chH31K.tar.gz
+Backup saved to: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/backups/backup_20261215_021427_9VVczH.tar.gz
 
 === Restore Operation ===
-Archive: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/backups/backup_20261215_014527_chH31K.tar.gz
+Archive: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/backups/backup_20261215_021427_9VVczH.tar.gz
 Requested member: os_lab_backup_source/data.txt
 [OK] Archive verification passed
 [OK] Requested regular file found
-Restore directory: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/sandbox/os_lab_restored/restore_20261215_014527_e5vM93
+Restore directory: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/sandbox/os_lab_restored/restore_20261215_021428_hVU6wj
 [OK] Selected file extracted
 [OK] File restored successfully
-Restored file: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/sandbox/os_lab_restored/restore_20261215_014527_e5vM93/data.txt
+Restored file: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/sandbox/os_lab_restored/restore_20261215_021428_hVU6wj/data.txt
 Restored file size: 15 bytes
 Restored file permissions: 600
 Original permissions and timestamps were not restored.
--rw------- 1 mohamed-ashraf mohamed-ashraf 15 Dec 15 01:45 /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/sandbox/os_lab_restored/restore_20261215_014527_e5vM93/data.txt
+-rw------- 1 mohamed-ashraf mohamed-ashraf 15 Dec 15 02:14 /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/sandbox/os_lab_restored/restore_20261215_021428_hVU6wj/data.txt
 
 === Restoration Verification ===
 Original file: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/sandbox/os_lab_backup_source/data.txt
-Restored file: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/sandbox/os_lab_restored/restore_20261215_014527_e5vM93/data.txt
+Restored file: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/sandbox/os_lab_restored/restore_20261215_021428_hVU6wj/data.txt
 [OK] Original and restored contents are identical
 [OK] Complete demo finished successfully
 

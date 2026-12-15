@@ -1,6 +1,6 @@
 PERMISSIONS AND USERS REPORT
 ============================
-Generated on: Mon Dec 14 07:48:07 PM EET 2026
+Generated on: Tue Dec 15 02:12:58 AM EET 2026
 Working directory: /home/mohamed-ashraf/Os-Linux-Project/subproject1_bash/sandbox/os_lab_perms
 Current user: mohamed-ashraf
 

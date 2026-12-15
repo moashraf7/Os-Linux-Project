@@ -832,6 +832,7 @@ restore_file() {
 
     log_message "Original permissions and timestamps were not restored."
 
+    # shellcheck disable=SC2012
     ls -lh -- "$RESTORED_FILE" |
         tee -a "$TEMP_REPORT" ||
         fail "Could not display restored file"
